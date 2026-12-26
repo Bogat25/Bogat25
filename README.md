@@ -1,14 +1,15 @@
 # Hi, I'm Bogát
 
-I'm a software engineer from Veszprém, Hungary. I take software from the first
-idea to a working product, and I run it on my own Proxmox and Docker servers.
+I build software and run it in my home lab, so "it works on my machine" is technically my deployment strategy. It all started with a Minecraft server when I was a kid, and it got a bit out of hand. More at **[gavaller.com](https://gavaller.com)**.
 
-**Live projects**
-- [ARK Plus](https://ark-plus.gavaller.com) - player statistics platform with ASP.NET Core, WPF, Angular and ClickHouse (private source code)
-- [Price Tracker](https://price-tracker.gavaller.com) - compares grocery prices every day with Python, Angular and MongoDB
-- [Six Empire](https://six-empire.gavaller.com) - strategy game with TypeScript, React and PixiJS
+![Technologies](https://skills.syvixor.com/api/icons?perline=10&i=csharp,dotnet,python,fastapi,angular,typescript,react,unity,git,githubactions,proxmox,docker,linux,tailscale,cloudflare,grafana,postgresql,mongodb,clickhouse,keycloak)
 
-**Research**
-- [Lasting relationships in changing networks](https://gavaller.com/research/tdk-2026) - 2nd place, student research conference 2026
+- 🎮 [ARK Plus](https://ark-plus.gavaller.com) - player statistics platform
+- 🛒 [Price Tracker](https://price-tracker.gavaller.com) - daily grocery price comparison
+- ⚔️ [Six Empire](https://six-empire.gavaller.com) - online strategy game
+- 🎓 [TDK paper](https://gavaller.com/research/tdk-2026) - 2nd place in student research, 2026
 
-More about how I work: [gavaller.com](https://gavaller.com)
+![Contributions in 2026](https://img.shields.io/badge/contributions_in_2026-3,600+-512BD4)
+![Merged pull requests](https://img.shields.io/badge/merged_pull_requests_since_Oct_2026-450+-2ea44f)
+
+![Yearly activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bogat25&theme=github_dark)
