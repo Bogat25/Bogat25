@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Bogát
 
-<!--
-**Bogat25/Bogat25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a software engineer from Veszprém, Hungary. I take software from the first
+idea to a working product, and I run it on my own Proxmox and Docker servers.
 
-Here are some ideas to get you started:
+**Live projects**
+- [ARK Plus](https://ark-plus.gavaller.com) - player statistics platform with ASP.NET Core, WPF, Angular and ClickHouse (private source code)
+- [Price Tracker](https://price-tracker.gavaller.com) - compares grocery prices every day with Python, Angular and MongoDB
+- [Six Empire](https://six-empire.gavaller.com) - strategy game with TypeScript, React and PixiJS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Research**
+- [Lasting relationships in changing networks](https://gavaller.com/research/tdk-2026) - 2nd place, student research conference 2026
+
+More about how I work: [gavaller.com](https://gavaller.com)
