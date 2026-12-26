@@ -2,7 +2,7 @@
 
 I build software and run it in my home lab, so "it works on my machine" is technically my deployment strategy. It all started with a Minecraft server when I was a kid, and it got a bit out of hand. More at **[gavaller.com](https://gavaller.com)**.
 
-![Technologies](https://skills.syvixor.com/api/icons?perline=10&i=csharp,dotnet,python,fastapi,angular,typescript,react,unity,git,githubactions,proxmox,docker,linux,tailscale,cloudflare,grafana,postgresql,mongodb,clickhouse,keycloak)
+![Technologies](https://skills.syvixor.com/api/icons?perline=15&i=csharp,dotnet,python,angular,typescript,react,proxmox,docker,linux,tailscale,cloudflare,keycloak,grafana,postgresql,mongodb)
 
 - 🎮 [ARK Plus](https://ark-plus.gavaller.com) - player statistics platform
 - 🛒 [Price Tracker](https://price-tracker.gavaller.com) - daily grocery price comparison
