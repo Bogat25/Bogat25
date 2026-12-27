@@ -11,5 +11,3 @@ I build software and run it in my home lab, so "it works on my machine" is techn
 
 ![Contributions in 2026](https://img.shields.io/badge/contributions_in_2026-3,600+-512BD4)
 ![Merged pull requests](https://img.shields.io/badge/merged_pull_requests_since_Oct_2026-450+-2ea44f)
-
-![Yearly activity](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Bogat25&theme=github_dark)
